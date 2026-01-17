@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-actions label {
+    padding: 8px 12px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    background-color: #1aa334;
+    width: 200px;
+    font-weight: bold;
+}
+
+.register-btn {
+    background: #1aa334;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 150px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)),
+        url("home.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn {
+    background: #1aa334;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid white;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+/* WHY CHOOSE US */
+.why {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.why h2 {
+    color: #1aa334;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+   
+  
+}
+
+.card {
+    background: #1aa334;
+    color: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+
+}
+.about-section {
+  background-image: url("about.png"); /* add your image */
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+  position: relative;
+}
+
+.about-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+.about-content {
+  max-width: 700px;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.about-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.about-title h2 {
+  margin: 0 15px;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.line {
+  width: 80px;
+  height: 2px;
+  background-color: #ffffff;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+.places-section {
+  background-color: #ffffff;
+  padding: 60px 40px;
+  margin: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #1fa64b;
+  margin-bottom: 50px;
+}
+
+/* Cards container */
+.places-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.place-card {
+  background: #fff;
+  width: 230px;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+/* Circular image */
+.place-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 70%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* Card title */
+.place-card h3 {
+  font-size: 18px;
+  color: #000;
+}
+.care{
+  background-color:green;
+}
